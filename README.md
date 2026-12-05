@@ -39,12 +39,21 @@ matière possède son propre dépôt avec les ressources partagées.
 | [TP-MethodologieConception](https://github.com/mouhibbenzina/TP-MethodologieConception) | Méthodologie de conception (Scrum) | Génie logiciel |
 | [TP-SGBD](https://github.com/mouhibbenzina/TP-SGBD) | Systèmes de gestion de bases de données | Données |
 | [TP-React](https://github.com/mouhibbenzina/TP-React) | React JS | Développement web |
+| [TP-Angular](https://github.com/mouhibbenzina/TP-Angular) | Angular | Développement web |
+| [TP-Symfony](https://github.com/mouhibbenzina/TP-Symfony) | Symfony | Développement web |
+| [TP-Express](https://github.com/mouhibbenzina/TP-Express) | Express JS | Développement web |
+| [TP-API](https://github.com/mouhibbenzina/TP-API) | API REST | Développement web |
 | [TP-SOA](https://github.com/mouhibbenzina/TP-SOA) | Architecture orientée services (SOA) | Développement web |
+| [TP-Java](https://github.com/mouhibbenzina/TP-Java) | Java & POO | Langages |
 | [TP-BigData](https://github.com/mouhibbenzina/TP-BigData) | Big Data (Hadoop, Spark, HBase) | Données |
 | [TP-PowerBI](https://github.com/mouhibbenzina/TP-PowerBI) | Power BI | Données |
 | [TP-DotNetMAUI](https://github.com/mouhibbenzina/TP-DotNetMAUI) | .NET MAUI | Mobile |
 | [TP-Mobile](https://github.com/mouhibbenzina/TP-Mobile) | Développement mobile (Android & MAUI) | Mobile |
+| [TP-Virtualisation](https://github.com/mouhibbenzina/TP-Virtualisation) | Virtualisation & Cloud (AZ-900, Docker) | Systèmes |
 | [TP-GenerativeIA](https://github.com/mouhibbenzina/TP-GenerativeIA) | IA générative & RAG | Intelligence artificielle |
+| [TP-IA-DataScience](https://github.com/mouhibbenzina/TP-IA-DataScience) | IA & Data Science | Intelligence artificielle |
+
+**Archive complète** : [RESSOURCES-ISETZ](https://github.com/mouhibbenzina/RESSOURCES-ISETZ) - toutes les ressources par filière (DSI, RSI, TI, stages).
 
 ## Comment utiliser
 
