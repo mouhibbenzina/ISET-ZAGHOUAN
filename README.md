@@ -30,6 +30,15 @@ ressources.
 - 🎓 **Ressources** — supports, sujets d'examen, liens utiles
 - 🤝 **Clubs** — activités et projets des clubs étudiants
 
+## Dépôts TP
+
+| Dépôt | Matière |
+| --- | --- |
+| [TP-ArchLog](https://github.com/mouhibbenzina/TP-ArchLog) | Architecture logicielle |
+| [TP-Urbanisation](https://github.com/mouhibbenzina/TP-Urbanisation) | Urbanisation des SI |
+| [TP-BigData](https://github.com/mouhibbenzina/TP-BigData) | Big Data |
+| [TP-eServices](https://github.com/mouhibbenzina/TP-eServices) | e-Services |
+
 ## Organisation proposée
 
 ```
