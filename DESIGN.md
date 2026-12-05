@@ -32,14 +32,13 @@ Couleurs mesurées sur le logo officiel (avec leur part de pixels) :
 2. Garder une marge de respiration autour du logo (au moins la hauteur du « i »).
 3. Fond recommandé : blanc ou bleu `#195399`. Éviter les fonds saturés.
 4. Le jaune `#f8c014` est un accent : une seule touche par visuel.
-5. La bannière (`assets/banner.svg`) suit la palette ci-dessus et ne remplace pas le logo.
+5. Le logo officiel est le seul élément d'identité du dépôt : pas de bannière ni de marque inventée.
 
 ## Assets du dépôt
 
 | Fichier | Usage |
 | :--- | :--- |
 | `assets/iset-logo.jpeg` | Logo officiel ISET Réseau |
-| `assets/banner.svg` | Bannière typographique du README |
 
 > Les documents de cours restent la propriété de leurs auteurs ; cette charte ne
 > couvre que les éléments graphiques créés pour ce dépôt.

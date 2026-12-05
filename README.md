@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="ISET Zaghouan - Institut Supérieur des Études Technologiques" width="100%">
-</p>
-
 <h1 align="center">ISET Zaghouan · المعهد العالي للدراسات التكنولوجية بزغوان</h1>
 
 <p align="center">
