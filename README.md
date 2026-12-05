@@ -1,74 +1,87 @@
-# ISET Zaghouan · المعهد العالي للدراسات التكنولوجية بزغوان
+<p align="center">
+  <img src="assets/banner.svg" alt="ISET Zaghouan - Institut Supérieur des Études Technologiques" width="100%">
+</p>
 
-**Institut Supérieur des Études Technologiques de Zaghouan (ISETZ)**
-Espace GitHub de la communauté étudiante de Zaghouan, en Tunisie.
+<h1 align="center">ISET Zaghouan · المعهد العالي للدراسات التكنولوجية بزغوان</h1>
 
-![Zaghouan](https://img.shields.io/badge/Zaghouan-Tunisie-e70013?style=flat-square)
-![Réseau des ISET](https://img.shields.io/badge/R%C3%A9seau%20des%20ISET-25%20%C3%A9tablissements-0a7ea4?style=flat-square)
-![Bienvenue](https://img.shields.io/badge/%C3%89tudiants-Bienvenue-2ea44f?style=flat-square)
+<p align="center">
+  <img alt="ISET" src="https://img.shields.io/badge/ISET-Zaghouan-0a7ea4?style=flat-square">
+  <img alt="Tunisie" src="https://img.shields.io/badge/Zaghouan-Tunisie-e70013?style=flat-square">
+  <img alt="Licence" src="https://img.shields.io/badge/Licence-Usage%20personnel-2ea44f?style=flat-square">
+  <img alt="Ressources" src="https://img.shields.io/badge/Ressources-Cours%20%C2%B7%20TD%20%C2%B7%20TP%20%C2%B7%20Projets-6f42c1?style=flat-square">
+</p>
+
+<p align="center">
+  Espace GitHub de la communauté étudiante de l'ISET de Zaghouan, en Tunisie.<br>
+  Cours, TD, TP et projets rangés par matière.
+</p>
 
 ---
 
 ## À propos
 
-L'ISET de Zaghouan est un établissement universitaire tunisien, membre du réseau
-national des ISETs (25 établissements) placé sous la tutelle du ministère de
-l'Enseignement supérieur et de la Recherche scientifique. Il délivre des licences
-appliquées dans les domaines de la technologie et de la gestion.
+L'**ISET de Zaghouan** (ISETZ) est un établissement universitaire tunisien, membre
+du réseau national des ISETs (25 établissements) placé sous la tutelle du
+ministère de l'Enseignement supérieur et de la Recherche scientifique. Il délivre
+des licences appliquées dans les domaines de la technologie et de la gestion.
 
-Ce dépôt est un **espace communautaire** : un endroit où les étudiants de
-l'ISET Zaghouan partagent leurs travaux pratiques (TP), leurs projets et leurs
-ressources.
+Ce dépôt est l'**index de la communauté GitHub** des étudiants de Zaghouan : chaque
+matière possède son propre dépôt avec les ressources partagées.
 
-> ⚠️ Ce dépôt est géré par des étudiants et **n'est pas un canal officiel** de
-> l'institut.
+> [!NOTE]
+> Dépôt géré par des étudiants : ce n'est **pas** un canal officiel de l'institut.
 
-## Ce que vous trouvez ici
+## Matières disponibles
 
-- 📚 **TP & cours** — travaux pratiques par matière et par niveau
-- 🚀 **Projets** — mini-projets, projets de fin d'études (PFE)
-- 🎓 **Ressources** — supports, sujets d'examen, liens utiles
-- 🤝 **Clubs** — activités et projets des clubs étudiants
+| Dépôt | Matière | Domaine |
+| :--- | :--- | :--- |
+| [TP-ArchLogicielle](https://github.com/mouhibbenzina/TP-ArchLogicielle) | Architecture logicielle | Génie logiciel |
+| [TP-SGBD](https://github.com/mouhibbenzina/TP-SGBD) | Systèmes de gestion de bases de données | Données |
+| [TP-React](https://github.com/mouhibbenzina/TP-React) | React JS | Développement web |
+| [TP-SOA](https://github.com/mouhibbenzina/TP-SOA) | Architecture orientée services (SOA) | Développement web |
+| [TP-BigData](https://github.com/mouhibbenzina/TP-BigData) | Big Data (Hadoop, Spark, HBase) | Données |
+| [TP-DotNetMAUI](https://github.com/mouhibbenzina/TP-DotNetMAUI) | .NET MAUI | Mobile |
+| [TP-Mobile](https://github.com/mouhibbenzina/TP-Mobile) | Développement mobile (Android & MAUI) | Mobile |
+| [TP-GenerativeIA](https://github.com/mouhibbenzina/TP-GenerativeIA) | IA générative & RAG | Intelligence artificielle |
 
-## Dépôts TP
+## Comment utiliser
 
-| Dépôt | Matière |
-| --- | --- |
-| [TP-ArchLogicielle](https://github.com/mouhibbenzina/TP-ArchLogicielle) | Architecture logicielle |
-| [TP-SGBD](https://github.com/mouhibbenzina/TP-SGBD) | Systèmes de gestion de bases de données |
-| [TP-React](https://github.com/mouhibbenzina/TP-React) | React JS |
-| [TP-SOA](https://github.com/mouhibbenzina/TP-SOA) | Architecture orientée services (SOA) |
-| [TP-BigData](https://github.com/mouhibbenzina/TP-BigData) | Big Data |
-| [TP-DotNetMAUI](https://github.com/mouhibbenzina/TP-DotNetMAUI) | .NET MAUI |
-| [TP-Mobile](https://github.com/mouhibbenzina/TP-Mobile) | Développement mobile (Android & MAUI) |
-| [TP-GenerativeIA](https://github.com/mouhibbenzina/TP-GenerativeIA) | IA générative & RAG |
-
-> Les ressources sont sous licence **usage personnel uniquement** : téléchargement
-> autorisé, mais pas de copie, de redistribution ni de captures d'écran.
-
-## Organisation proposée
-
-```
-tp/            # travaux pratiques par matière
-projets/       # mini-projets et PFE
-clubs/         # activités des clubs étudiants
-ressources/    # supports, examens, liens
-```
+1. Choisir la matière dans le tableau ci-dessus
+2. Cliquer sur **Code → Download ZIP** (ou `git clone`)
+3. Consulter les ressources localement, pour votre étude personnelle
 
 ## Contribuer
 
-1. Fork le dépôt
+Les contributions des étudiants de l'ISET Zaghouan sont les bienvenues :
+
+1. Fork le dépôt de la matière
 2. Créez une branche : `git checkout -b feature/ma-contribution`
-3. Ajoutez vos fichiers dans le dossier qui convient
+3. Rangez vos fichiers dans le dossier de la séance ou de l'atelier
 4. Ouvrez une Pull Request
 
-Merci de ne jamais publier de clés, mots de passe ou données personnelles.
+Consultez [CONTRIBUTING.md](CONTRIBUTING.md) pour les règles complètes.
 
-## Communauté
+## Licence
 
-- Étudiants, enseignants et clubs de l'ISET Zaghouan sont les bienvenus
-- Ouvrez une [issue](../../issues) pour proposer une idée ou signaler un problème
+Les ressources sont sous **usage personnel uniquement** : le téléchargement est
+autorisé, mais la copie, la redistribution, la modification et les captures
+d'écran ne le sont pas. Voir [LICENSE.md](LICENSE.md).
+
+> Les documents de cours (PDF des enseignants, examens, etc.) restent la
+> propriété de leurs auteurs respectifs.
+
+## Liens
+
+- [Site officiel de l'ISET Zaghouan](https://isetzg.rnu.tn)
+- [Page Facebook officielle](https://www.facebook.com/ISETZAGHOUAN/)
+- [Guide étudiant ISET Zaghouan](https://guideisetzg.tn)
+- [Réseau des ISET - Wikipédia](https://fr.wikipedia.org/wiki/Institut_sup%C3%A9rieur_des_%C3%A9tudes_technologiques)
+- [Sujet GitHub `iset-zaghouan`](https://github.com/topics/iset-zaghouan)
+- [Profil GitHub](https://github.com/mouhibbenzina)
 
 ---
 
-Made with ❤️ by the ISET Zaghouan student community.
+<p align="center">
+  <img src="assets/logo.svg" alt="ISET Zaghouan" width="64"><br>
+  <sub>Made with ❤️ by the ISET Zaghouan student community</sub>
+</p>
