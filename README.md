@@ -36,10 +36,12 @@ matière possède son propre dépôt avec les ressources partagées.
 | Dépôt | Matière | Domaine |
 | :--- | :--- | :--- |
 | [TP-ArchLogicielle](https://github.com/mouhibbenzina/TP-ArchLogicielle) | Architecture logicielle | Génie logiciel |
+| [TP-MethodologieConception](https://github.com/mouhibbenzina/TP-MethodologieConception) | Méthodologie de conception (Scrum) | Génie logiciel |
 | [TP-SGBD](https://github.com/mouhibbenzina/TP-SGBD) | Systèmes de gestion de bases de données | Données |
 | [TP-React](https://github.com/mouhibbenzina/TP-React) | React JS | Développement web |
 | [TP-SOA](https://github.com/mouhibbenzina/TP-SOA) | Architecture orientée services (SOA) | Développement web |
 | [TP-BigData](https://github.com/mouhibbenzina/TP-BigData) | Big Data (Hadoop, Spark, HBase) | Données |
+| [TP-PowerBI](https://github.com/mouhibbenzina/TP-PowerBI) | Power BI | Données |
 | [TP-DotNetMAUI](https://github.com/mouhibbenzina/TP-DotNetMAUI) | .NET MAUI | Mobile |
 | [TP-Mobile](https://github.com/mouhibbenzina/TP-Mobile) | Développement mobile (Android & MAUI) | Mobile |
 | [TP-GenerativeIA](https://github.com/mouhibbenzina/TP-GenerativeIA) | IA générative & RAG | Intelligence artificielle |
