@@ -34,10 +34,19 @@ ressources.
 
 | Dépôt | Matière |
 | --- | --- |
-| [TP-ArchLog](https://github.com/mouhibbenzina/TP-ArchLog) | Architecture logicielle |
-| [TP-Urbanisation](https://github.com/mouhibbenzina/TP-Urbanisation) | Urbanisation des SI |
+| [TP-ArchLogicielle](https://github.com/mouhibbenzina/TP-ArchLogicielle) | Architecture logicielle |
+| [TP-SGBD](https://github.com/mouhibbenzina/TP-SGBD) | Systèmes de gestion de bases de données |
+| [TP-React](https://github.com/mouhibbenzina/TP-React) | React JS |
+| [TP-SOA](https://github.com/mouhibbenzina/TP-SOA) | Architecture orientée services (SOA) |
 | [TP-BigData](https://github.com/mouhibbenzina/TP-BigData) | Big Data |
-| [TP-eServices](https://github.com/mouhibbenzina/TP-eServices) | e-Services |
+| [TP-DotNetMAUI](https://github.com/mouhibbenzina/TP-DotNetMAUI) | .NET MAUI |
+| [TP-Mobile](https://github.com/mouhibbenzina/TP-Mobile) | Développement mobile (Android & MAUI) |
+| [TP-GenerativeIA](https://github.com/mouhibbenzina/TP-GenerativeIA) | IA générative & RAG |
+| [TP-PowerBI](https://github.com/mouhibbenzina/TP-PowerBI) | Power BI |
+| [TP-MethodologieConception](https://github.com/mouhibbenzina/TP-MethodologieConception) | Méthodologie de conception (Scrum) |
+
+> Les ressources sont sous licence **usage personnel uniquement** : téléchargement
+> autorisé, mais pas de copie, de redistribution ni de captures d'écran.
 
 ## Organisation proposée
 
