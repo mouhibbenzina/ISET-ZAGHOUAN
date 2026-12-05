@@ -105,5 +105,5 @@ d'écran ne le sont pas. Voir [LICENSE.md](LICENSE.md).
 
 <p align="center">
   <img src="assets/iset-logo.jpeg" alt="ISET Zaghouan" width="56"><br>
-  <sub>Made with ❤️ by the ISET Zaghouan student community</sub>
+  <sub>Made with ❤️ by Mouhib Benzina</sub>
 </p>
