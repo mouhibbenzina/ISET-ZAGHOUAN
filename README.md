@@ -55,16 +55,16 @@ matière possède son propre dépôt avec les ressources partagées.
 
 ## Archive complète
 
-Toutes les ressources de toutes les filières, classées par semestre et par matière,
-sont dans **[RESSOURCES-ISETZ](https://github.com/mouhibbenzina/RESSOURCES-ISETZ)**
-(index détaillé dans son README) :
+Toutes les ressources de toutes les filières, classées par semestre et par matière :
 
-| Filière | Contenu | Taille |
+| Dépôt | Contenu | Taille |
 | :--- | :--- | ---: |
-| DSI | DSI 22, DSI 32 | 209 MB |
-| RSI | RSI 21, RSI 31 | 452 MB |
-| TI | versions 2021-22 et 2023-24 | 167 MB |
-| Stages | Initiation, journal, PFE... | 10 MB |
+| [RESSOURCES-DSI](https://github.com/mouhibbenzina/RESSOURCES-DSI) | DSI 22, DSI 32 | 209 MB |
+| [RESSOURCES-RSI](https://github.com/mouhibbenzina/RESSOURCES-RSI) | RSI 21, RSI 31 | 452 MB |
+| [RESSOURCES-TI](https://github.com/mouhibbenzina/RESSOURCES-TI) | TI 2021-22, TI 2023-24 | 167 MB |
+| [RESSOURCES-STAGES](https://github.com/mouhibbenzina/RESSOURCES-STAGES) | Stages et divers | 11 MB |
+
+L'[index RESSOURCES-ISETZ](https://github.com/mouhibbenzina/RESSOURCES-ISETZ) regroupe ces dépôts.
 
 ## Comment utiliser
 
