@@ -53,7 +53,18 @@ matière possède son propre dépôt avec les ressources partagées.
 | [TP-GenerativeIA](https://github.com/mouhibbenzina/TP-GenerativeIA) | IA générative & RAG | Intelligence artificielle |
 | [TP-IA-DataScience](https://github.com/mouhibbenzina/TP-IA-DataScience) | IA & Data Science | Intelligence artificielle |
 
-**Archive complète** : [RESSOURCES-ISETZ](https://github.com/mouhibbenzina/RESSOURCES-ISETZ) - toutes les ressources par filière (DSI, RSI, TI, stages).
+## Archive complète
+
+Toutes les ressources de toutes les filières, classées par semestre et par matière,
+sont dans **[RESSOURCES-ISETZ](https://github.com/mouhibbenzina/RESSOURCES-ISETZ)**
+(index détaillé dans son README) :
+
+| Filière | Contenu | Taille |
+| :--- | :--- | ---: |
+| DSI | DSI 22, DSI 32 | 209 MB |
+| RSI | RSI 21, RSI 31 | 452 MB |
+| TI | versions 2021-22 et 2023-24 | 167 MB |
+| Stages | Initiation, journal, PFE... | 10 MB |
 
 ## Comment utiliser
 
