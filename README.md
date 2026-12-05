@@ -42,8 +42,6 @@ ressources.
 | [TP-DotNetMAUI](https://github.com/mouhibbenzina/TP-DotNetMAUI) | .NET MAUI |
 | [TP-Mobile](https://github.com/mouhibbenzina/TP-Mobile) | Développement mobile (Android & MAUI) |
 | [TP-GenerativeIA](https://github.com/mouhibbenzina/TP-GenerativeIA) | IA générative & RAG |
-| [TP-PowerBI](https://github.com/mouhibbenzina/TP-PowerBI) | Power BI |
-| [TP-MethodologieConception](https://github.com/mouhibbenzina/TP-MethodologieConception) | Méthodologie de conception (Scrum) |
 
 > Les ressources sont sous licence **usage personnel uniquement** : téléchargement
 > autorisé, mais pas de copie, de redistribution ni de captures d'écran.
