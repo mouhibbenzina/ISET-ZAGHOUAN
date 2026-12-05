@@ -5,10 +5,14 @@
 <h1 align="center">ISET Zaghouan · المعهد العالي للدراسات التكنولوجية بزغوان</h1>
 
 <p align="center">
-  <img alt="ISET" src="https://img.shields.io/badge/ISET-Zaghouan-0a7ea4?style=flat-square">
-  <img alt="Tunisie" src="https://img.shields.io/badge/Zaghouan-Tunisie-e70013?style=flat-square">
+  <img src="assets/iset-logo.jpeg" alt="Logo ISET Zaghouan" width="90">
+</p>
+
+<p align="center">
+  <img alt="ISET" src="https://img.shields.io/badge/ISET-Zaghouan-195399?style=flat-square">
+  <img alt="Tunisie" src="https://img.shields.io/badge/Zaghouan-Tunisie-63bec7?style=flat-square">
   <img alt="Licence" src="https://img.shields.io/badge/Licence-Usage%20personnel-2ea44f?style=flat-square">
-  <img alt="Ressources" src="https://img.shields.io/badge/Ressources-Cours%20%C2%B7%20TD%20%C2%B7%20TP%20%C2%B7%20Projets-6f42c1?style=flat-square">
+  <img alt="Ressources" src="https://img.shields.io/badge/Ressources-Cours%20%C2%B7%20TD%20%C2%B7%20TP%20%C2%B7%20Projets-f8c014?style=flat-square">
 </p>
 
 <p align="center">
@@ -84,6 +88,6 @@ d'écran ne le sont pas. Voir [LICENSE.md](LICENSE.md).
 ---
 
 <p align="center">
-  <img src="assets/logo.svg" alt="ISET Zaghouan" width="64"><br>
+  <img src="assets/iset-logo.jpeg" alt="ISET Zaghouan" width="56"><br>
   <sub>Made with ❤️ by the ISET Zaghouan student community</sub>
 </p>
